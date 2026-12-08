@@ -1,3 +1,4 @@
+---
 name: query-classification
 description: Classify an engineer's question about the indexed repository by scope, intent and risk, and return the five-key routing record that the workflow's Question valid? and Approval required gates read. Use for every incoming investigation question before any retrieval.
 ---
