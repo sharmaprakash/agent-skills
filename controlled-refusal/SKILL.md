@@ -1,3 +1,4 @@
+---
 name: controlled-refusal
 description: The single exit for every run that must not produce an answer, either because the question is out of scope or because the reviewer rejected it. Return the three-key controlled response JSON shown to the user and read by the Run Trace Agent.
 ---
