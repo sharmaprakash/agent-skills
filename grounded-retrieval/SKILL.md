@@ -1,3 +1,4 @@
+---
 name: grounded-retrieval
 description: First-pass, read-only evidence retrieval from the indexed repository. Search the knowledge base once and return the fixed chunks evidence JSON that the Evidence found gate, the Grounded Answer LLM, Reviewer Approval and the Run Trace Agent read. Use for the first retrieval attempt of every valid question.
 ---
