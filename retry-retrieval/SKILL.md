@@ -1,3 +1,4 @@
+---
 name: retry-retrieval
 description: Second and last read-only retrieval attempt, used only when the first search returned EMPTY or a reply outside the evidence contract. Search again with different keywords, fall back to grep, and return the same chunks evidence JSON with attempt 2. Use only on the Evidence found false branch.
 ---
