@@ -1,3 +1,4 @@
+---
 name: run-audit-record
 description: Write the eight-key audit record of a workflow run - route, refresh, index status, risk, approval, chunk count, final outcome and tokens - from the steps' outputs. The record's final_outcome must equal what the user actually received. Use as the last step of every run.
 ---
