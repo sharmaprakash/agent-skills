@@ -1,3 +1,4 @@
+---
 name: index-builder
 description: Scan a cloned repository and write the chunk index (codebase_chunks.md) and manifest (index_manifest.json) that the retriever searches, then return the six-key index status record. Use only in the Index Refresh sub-workflow when refresh_index is yes.
 ---
